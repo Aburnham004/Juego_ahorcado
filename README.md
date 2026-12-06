@@ -43,7 +43,7 @@ Juego del Ahorcado de un solo jugador que se ejecuta en la consola. El sistema e
 ## Cómo ejecutar
 
 ```bash
-git clone https://github.com/<Aburnham004>/ahorcado-consola.git
+git clone https://github.com/Aburnham004/ahorcado-consola.git
 cd ahorcado-consola
 python main.py
 ```
