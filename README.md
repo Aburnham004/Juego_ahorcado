@@ -1,7 +1,6 @@
 # Juego del Ahorcado (consola)
 
-Proyecto de la asignatura **[Nombre de la asignatura]** – Ingeniería de Software y Sistemas, tercer semestre.
-**Autor:** [Tu nombre]
+Proyecto Juego Ahorcado - Ariel Burnham Marcillo
 
 Juego del Ahorcado de un solo jugador que se ejecuta en la consola. El sistema elige una palabra secreta al azar y el jugador intenta descubrirla letra por letra con un máximo de 6 fallos.
 
